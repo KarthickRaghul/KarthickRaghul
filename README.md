@@ -30,43 +30,23 @@ karthick@blackarch:~$ ./contribute.sh --knowledge
 [+] Publishing technical writeups...
 [+] 2 repositories found.
 
-[01] COMP TIA SECURITY+ SY0-701
+[01] COMPTIA SECURITY+ SY0-701
      └── Exam Guide & Practice Resources
-     └── https://karthickraghul.github.io/CompTIA-Secutiy-701-Guide/
+     └── https://karthickraghul/CompTIA-Secutiy-701-Guide/
 
-[02] AWS CLOUD PRACTITIONER
+[02] AWS CLOUD PRACTITIONER CLF-C02
      └── Study Notes & Exam Resources
-     └── https://karthickraghul.github.io/aws-cloud-practitioner-notes-and-resources/
+     └── https://karthickraghul/aws-cloud-practitioner-notes-and-resources/
 
 [+] Knowledge shared successfully.
 ```
 
-```html
-<div align="center">
-
-<a href="https://karthickraghul.github.io/CompTIA-Secutiy-701-Guide/">
-  <img src="https://img.shields.io/badge/🛡️_CompTIA_Security%2B-SY0--701-0b0f19?style=for-the-badge&logo=hackthebox&logoColor=00ffa3"/>
-</a>
-
-<a href="https://karthickraghul.github.io/aws-cloud-practitioner-notes-and-resources/">
-  <img src="https://[+] Publishing technical writeups...
-[+] 2 repositories found.
-
-[01] COMP TIA SECURITY+ SY0-701
-     └── Exam Guide & Practice Resources
-     └── https://karthickraghul.github.io/CompTIA-Secutiy-701-Guide/
-
-[02] AWS CLOUD PRACTITIONER
-     └── Study Notes & Exam Resources
-     └── https://karthickraghul.github.io/aws-cloud-practitioner-notes-and-resources/
-
-[+] Knowledge shared successfully.img.shields.io/badge/☁️_AWS_Cloud-Practitioner-0b0f19?style=for-the-badge&logo=amazonaws&logoColor=00ffa3"/>
-</a>
-
-</div>
-```
+##### *deployed links :* 
+[↗ Explore CopmTIA Security+ Guide](https://karthickraghul.github.io/CompTIA-Secutiy-701-Guide/) 
+[↗ Explore AWS Cloud Practitioner Guide](https://karthickraghul.github.io/aws-cloud-practitioner-notes-and-resources/)
 
 ---
+
 ### `>live telemetry`
 <div align="center">
   <br/>
