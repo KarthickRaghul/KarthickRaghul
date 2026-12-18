@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing Animation -->
 <a href="https://github.com/KarthickRaghul">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00FFA3&center=true&vCenter=true&width=600&lines=const+role+%3D+%22Cybersecurity+Researcher%22%3B;VAPT+%E2%80%A2+Threat+Detection+%E2%80%A2+SIEM;Go+%26+C%2B%2B+Low-Level+Systems;AWS+Certified+Cloud+Practitioner;LeetCode+Knight+%7C+Top+3%25+Global;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00FFA3&center=true&vCenter=true&width=600&lines=const+domain+%3D+%22Cybersecurity%20%26%20Devlopment%22%3B;Comptia+Security+%2B+Certified;AWS+Certified+Cloud+Practitioner;LeetCode+Knight+%7C+Top+3%25+Global;" alt="Typing SVG" />
 </a>
 
 </div>
@@ -15,69 +15,59 @@
 ### `> whoami`
 
 ```bash
-karthick@sec-ops:~$ cat about.md
+karthick@blackarch:~$ cat about.md
 ```
 
-> **Cybersecurity researcher & systems-focused developer** operating at the intersection of offensive/defensive security and resilient infrastructure. Passionate about vulnerability research, log telemetry & SIEM hunting, cloud hardening, and writing low-latency system utilities with algorithmic precision.
+> **Cybersecurity enthusiast & systems-focused developer** with strong foundational knowledge, continuously learning about more scalable systems.
 
 ---
 
-### `0x01 // TACTICAL DOMAINS`
+### ` > writeups `
 
+```bash
+karthick@blackarch:~$ ./contribute.sh --knowledge
+
+[+] Publishing technical writeups...
+[+] 2 repositories found.
+
+[01] COMP TIA SECURITY+ SY0-701
+     └── Exam Guide & Practice Resources
+     └── https://karthickraghul.github.io/CompTIA-Secutiy-701-Guide/
+
+[02] AWS CLOUD PRACTITIONER
+     └── Study Notes & Exam Resources
+     └── https://karthickraghul.github.io/aws-cloud-practitioner-notes-and-resources/
+
+[+] Knowledge shared successfully.
 ```
-┌──[ 🛡️ OFFENSIVE // VAPT & APPSEC ]
-│   ├── OWASP Top 10 web & API vulnerability assessments
-│   └── Network enumeration, access control testing & exploit analysis
-│
-├──[ 🛰️ DEFENSIVE // SEC-OPS & DETECTION ]
-│   ├── SIEM telemetry & rule writing (Wazuh, Splunk, Nessus)
-│   └── Active Directory analysis, ISO 27001 & NIST compliance frameworks
-│
-├──[ ⚡ CORE SYSTEMS // LOW-LEVEL & CONCURRENCY ]
-│   ├── High-performance algorithmic problem solving (700+ solved • LeetCode Knight)
-│   └── Thread-safe architectures, multi-threading, and Linux system-level tooling
-│
-└──[ ☁️ CLOUD HARDENING // ARCHITECTURE & FORENSICS ]
-    ├── AWS security architecture & serverless pipelines (AWS Certified: 914/1000)
-    └── Cryptographic chain-of-custody verification & digital forensics
+
+```html
+<div align="center">
+
+<a href="https://karthickraghul.github.io/CompTIA-Secutiy-701-Guide/">
+  <img src="https://img.shields.io/badge/🛡️_CompTIA_Security%2B-SY0--701-0b0f19?style=for-the-badge&logo=hackthebox&logoColor=00ffa3"/>
+</a>
+
+<a href="https://karthickraghul.github.io/aws-cloud-practitioner-notes-and-resources/">
+  <img src="https://[+] Publishing technical writeups...
+[+] 2 repositories found.
+
+[01] COMP TIA SECURITY+ SY0-701
+     └── Exam Guide & Practice Resources
+     └── https://karthickraghul.github.io/CompTIA-Secutiy-701-Guide/
+
+[02] AWS CLOUD PRACTITIONER
+     └── Study Notes & Exam Resources
+     └── https://karthickraghul.github.io/aws-cloud-practitioner-notes-and-resources/
+
+[+] Knowledge shared successfully.img.shields.io/badge/☁️_AWS_Cloud-Practitioner-0b0f19?style=for-the-badge&logo=amazonaws&logoColor=00ffa3"/>
+</a>
+
+</div>
 ```
 
 ---
-
-### `0x02 // SYSTEM WEAPONRY & TOOLCHAIN`
-
-<table>
-  <tr>
-    <td align="center" width="25%"><b>SecOps & Auditing</b></td>
-    <td>
-      <code>Wazuh</code> <code>Splunk</code> <code>Nessus</code> <code>Active Directory</code> <code>Burp Suite</code> <code>Nmap</code> <code>Wireshark</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><b>Languages</b></td>
-    <td>
-      <code>Go</code> <code>C++</code> <code>Python</code> <code>Java</code> <code>Bash</code> <code>TypeScript</code> <code>SQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><b>Cloud & DevOps</b></td>
-    <td>
-      <code>AWS</code> <code>Docker</code> <code>Kubernetes</code> <code>Linux (Kernel/Admin)</code> <code>Git</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><b>Data & Storage</b></td>
-    <td>
-      <code>PostgreSQL</code> <code>Redis</code> <code>MongoDB</code> <code>DynamoDB</code> <code>FastAPI</code>
-    </td>
-  </tr>
-</table>
-
----
-
-### `0x03 // LIVE TELEMETRY`
-
-
+### `>live telemetry`
 <div align="center">
   <br/>
   <img src="https://streak-stats.demolab.com/?user=KarthickRaghul&theme=tokyonight&hide_border=true&background=0b0f19&ring=00ffa3&fire=00ffa3&currStreakLabel=00ffa3&sideNums=38bdf8&sideLabels=94a3b8&dates=64748b" width="85%" alt="GitHub Streak" />
